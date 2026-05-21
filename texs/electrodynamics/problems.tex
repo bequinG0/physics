@@ -13,6 +13,7 @@
 \usepackage{float}
 \usepackage{enumitem}
 \usepackage{caption}
+\usepackage{tikz}
 \usepackage{array}
 \geometry{
 	a4paper,
@@ -674,4 +675,34 @@
 	\end{equation}
 	
 	\quad \textbf{Ответ}: $v_\varphi = \dfrac{c}{\sqrt{\varepsilon_\perp \pm \varepsilon_\alpha}}$ 
+	
+	\quad \textbf{Задача 784.} Поток частиц с зарядом $e$ и скоростью $v \ll c$ рассеивается на абсолютно твёрдой сфере радиуса $a$. Найти эффективное излучение $d\varkappa_\omega$ в интервале частот $d\omega$. Чему равно полное эффективное излучение $\varkappa$?
+	
+	\quad \textbf{Решение.} Зададимся прицельным параметром:
+	
+	\begin{equation}
+		\sin\alpha = \dfrac{s}{a}, \quad \theta = \pi - 2\alpha \quad \Leftrightarrow \quad s = a\cos\dfrac{\theta}{2}
+	\end{equation}
+	
+	\quad Согласно выражениям из задачника: 
+	
+	\begin{equation}
+		d\varkappa = 2\pi \displaystyle\int\limits_{0}^{\infty} d\Delta W sds, \quad d\Delta W = \dfrac{2}{3\pi c^3} e\Delta\vec{v^2} 
+	\end{equation}
+	
+	\quad Теперь, исходя из геометрии задачи, определим изменение скоростей:
+	
+	\begin{equation}
+		\vec{p_2} - \vec{p_1} = \Delta \vec{p} \implies 2v\cos\alpha = m\Delta v \quad \Leftrightarrow \quad \Delta v = 2v\cos\dfrac{\theta}{2}
+	\end{equation}
+	
+	\quad Таким образом, выразим дифференциальное сечение: 
+	
+	\begin{equation}
+		d\varkappa = -2\pi \displaystyle\int\limits_{0}^{\infty} \dfrac{8ev^2}{6\pi c^3}\cos^2 \dfrac{\theta}{2} \sin\theta d\theta 
+	\end{equation}
+	
+	\quad \textbf{Задача 681.} Кристаллическая решётка способна принимать импульс только дискретными порциями $\mathbf{q} = 2\pi\hbar\mathbf{g}$, где $\mathbf{g}$ — вектор обратной решётки. В случае кристаллической решётки, элементарная ячейка которой имеет форму прямоугольного параллелепипеда с ребрами $a_1$, $a_2$, $a_3$, вектор $\mathbf{g} = \left( \dfrac{n_1}{a_1}, \dfrac{n_2}{a_2}, \dfrac{n_3}{a_3} \right)$, где $n_1$, $n_2$, $n_3$ — любые целые числа. Считая, что кристалл, имеющий очень большую массу, не может принимать от частицы энергию, выяснить, какой характер будет иметь угловое распределение частиц, рассеиваемых на монокристалле.
+	
+	\quad \textbf{Задача 857.} Частицы среды имеют одинаковые по абсолютной величине скорости $v_0$, распределённые сферически симметрично, заряды $e$ и массы $m$. Вычислить среднюю силу $\mathbf{F}$, действующую на пробную частицу с зарядом $e'$ и массой $m'$, которая движется со скоростью $\mathbf{v}$.
 \end{document}
