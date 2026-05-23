@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.5.11)  20 MAY 2026 02:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.5.11)  24 MAY 2026 01:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -961,6 +961,12 @@ een already used, duplicate ignored
                    \relax 
 l.665 	\end{equation}
                       [10]
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.712 	
+        [11]
 
 Package caption Warning: Unused \captionsetup[figure] on input line 45.
 See the caption package documentation for explanation.
@@ -974,13 +980,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.708 \end{document}
-                     [11]
-pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
-een already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.708 \end{document}
+l.762 \end{document}
                      [12] (.build/problems.aux)
  ***********
 LaTeX2e <2025-11-01>
@@ -990,8 +990,8 @@ Package rerunfilecheck Info: File `problems.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 24417 strings out of 467525
- 438136 string characters out of 5425861
+ 24426 strings out of 467525
+ 438235 string characters out of 5425861
  873571 words of memory out of 5000000
  52885 multiletter control sequences out of 15000+600000
  636521 words of font info for 65 fonts, out of 8000000 for 9000
@@ -1011,10 +1011,10 @@ exmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texmf-dist
 /fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texmf-dist/fonts/ty
 pe1/public/cm-super/sfbx1200.pfb></usr/share/texmf-dist/fonts/type1/public/cm-s
 uper/sfrm1200.pfb>
-Output written on .build/problems.pdf (12 pages, 251635 bytes).
+Output written on .build/problems.pdf (12 pages, 256419 bytes).
 PDF statistics:
- 221 PDF objects out of 1000 (max. 8388607)
- 173 compressed objects within 2 object streams
- 74 named destinations out of 1000 (max. 500000)
+ 231 PDF objects out of 1000 (max. 8388607)
+ 183 compressed objects within 2 object streams
+ 83 named destinations out of 1000 (max. 500000)
  13 words of extra memory for PDF output out of 10000 (max. 10000000)
 
