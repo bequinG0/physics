@@ -1,0 +1,139 @@
+\documentclass[12pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{caption}
+
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{navigation symbols}{}
+
+\title{Электронная Оже-спектроскопия}
+\author{И.~М.~Куликовских}
+\date{}
+
+\begin{document}
+	
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+	% Слайд 1: Введение
+	\begin{frame}{Введение}
+		\begin{itemize}
+			\item Электронная Оже-спектроскопия (ЭОС) -- метод анализа элементного состава и химического состояния поверхности твёрдого тела.
+			\item Глубина анализа: от нескольких ангстрем до единиц нанометров.
+			\item Применение: физика поверхности, микро- и наноэлектроника, катализ, материаловедение.
+			\item Основан на эффекте Оже (Пьер Оже, 1925).
+		\end{itemize}
+	\end{frame}
+	
+	% Слайд 2: Физический принцип (часть 1)
+	\begin{frame}{Эффект Оже: трёхэлектронный процесс}
+		\begin{enumerate}
+			\item Первичный электронный пучок (1--10 кэВ) выбивает электрон с внутренней оболочки (например, $K$-уровня), создавая вакансию.
+			\item Вакансия заполняется электроном с более высокого уровня (например, $L$), высвобождая энергию.
+			\item Энергия передаётся третьему электрону (Оже-электрону), который эмитируется.
+		\end{enumerate}
+		\begin{center}
+			\includegraphics[width=0.5\textwidth]{../../images/specroscopy.jpeg}\\
+			{\tiny Рис. 1: Структура переходов}
+		\end{center}
+	\end{frame}
+	
+	% Слайд 4: Почему выбивается внутренний электрон?
+	\begin{frame}{Почему выбивается внутренний электрон?}
+		На первый взгляд может показаться, что процесс выбивания электрона с более высоких энергетических уровней более вероятен, чем с нижних.
+		
+		Золотое правило Ферми:
+		\begin{equation*}
+			W_{fi} = \frac{2\pi}{\hbar} |\langle f|\hat{V}|i\rangle|^2 \rho(E_f), \quad \hat{V} = -e\mathbf{E}\cdot\mathbf{r}
+		\end{equation*}
+		Для алюминия ($Z=13$):
+		\begin{itemize}
+			\item $M_{1s} \approx 8.1 \cdot 10^{-4}$ а.е.
+			\item $M_{3p} \sim 10^{-6}$ а.е.
+			\item $\dfrac{|M_{1s}|^2}{|M_{3p}|^2} \sim 10^{5}$ -- внутренний электрон выбивается в $\sim 100\,000$ раз чаще.
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}{Оже-эмиссия vs. рентгеновская флуоресценция}
+		Два канала релаксации:
+		\begin{itemize}
+			\item Испускание рентгеновского фотона.
+			\item Эмиссия Оже-электрона.
+		\end{itemize}
+		Вероятности зависят от атомного номера $Z$:
+		\begin{itemize}
+			\item Лёгкие элементы (C, Al, Si) -- доминирует Оже.
+			\item Тяжёлые элементы (Au, Pb) -- доминирует рентген.
+		\end{itemize}
+		\begin{center}
+			\includegraphics[width=0.55\textwidth]{../../images/specroscopy_2.jpeg}\\
+			{\tiny Рис. 2: Выход Оже-электронов (оранжевый) и рентгена (синий)}
+		\end{center}
+	\end{frame}
+	
+	% Слайд 6: Химическое состояние
+	\begin{frame}{Информация о химическом состоянии}
+		\begin{itemize}
+			\item Форма и сдвиг Оже-пика зависят от химического окружения атома.
+			\item Переходы с участием валентных электронов ($KVV$, $LVV$) отражают плотность состояний валентной зоны.
+			\item По форме пика можно отличить:
+			\begin{itemize}
+				\item чистый металл от оксида (Al и Al$_2$O$_3$),
+				\item графит от алмаза (углерод).
+			\end{itemize}
+		\end{itemize}
+	\end{frame}
+	
+	% Слайд 7: Угловое разрешение и структура
+	\begin{frame}{Кристаллическая структура поверхности}
+		\begin{itemize}
+			\item Метод углового разрешения: измеряется $I(\theta, \phi)$ для фиксированного Оже-пика.
+			\item Эффект прямого фокусирования: электроны фокусируются вдоль рядов атомов.
+			\item Угловая диаграмма отражает симметрию расположения атомов.
+			\item Примеры:
+			\begin{itemize}
+				\item грань (111) -- ось 6-го порядка,
+				\item грань (100) -- ось 4-го порядка.
+			\end{itemize}
+			\item Оже-дифракция чувствительна к ближнему порядку (2--5 координационных сфер).
+		\end{itemize}
+	\end{frame}
+	
+	% Слайд 8: Преимущества и ограничения
+	\begin{frame}{Преимущества и ограничения метода}
+		\textbf{Преимущества:}
+		\begin{itemize}
+			\item Высокая поверхностная чувствительность (единицы нм).
+			\item Элементный и химический анализ одновременно.
+			\item Чувствительность к лёгким элементам.
+		\end{itemize}
+		\textbf{Ограничения:}
+		\begin{itemize}
+			\item Не детектирует водород и гелий.
+			\item Требует сверхвысокого вакуума.
+			\item Для тяжёлых элементов уступает рентгеновским методам.
+		\end{itemize}
+	\end{frame}
+	
+	% Слайд 10: Литература
+	\begin{frame}[allowframebreaks]{Литература}
+		\footnotesize
+		\begin{enumerate}
+			\item Bambynek~W. et al. \emph{X-Ray Fluorescence Yields, Auger, and Coster-Kronig Transition Probabilities} // Rev. Mod. Phys. -- 1972. -- Vol. 44, No. 4. -- P. 716--813.
+			\item Briggs~D., Seah~M.P. \emph{Practical Surface Analysis by Auger and X-ray Photoelectron Spectroscopy}. -- Chichester, 1983.
+			\item Childs~K.D. et al. \emph{Handbook of Auger Electron Spectroscopy}. -- Eden Prairie, 1995.
+			\item Davis~L.E. et al. \emph{Handbook of Auger Electron Spectroscopy}. -- Eden Prairie, 1976.
+			\item Hofmann~S. \emph{Auger- and X-Ray Photoelectron Spectroscopy in Materials Science}. -- Berlin: Springer, 2013.
+			\item Ландау~Л.Д., Лифшиц~Е.М. \emph{Квантовая механика: нерелятивистская теория}. -- М.: Наука, 2004.
+		\end{enumerate}
+	\end{frame}
+	
+\end{document}
