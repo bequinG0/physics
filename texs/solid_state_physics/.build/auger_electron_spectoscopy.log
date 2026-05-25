@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.5.11)  25 MAY 2026 04:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.5.11)  25 MAY 2026 10:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -483,51 +483,59 @@ File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen171
 \Gin@req@width=\dimen172
+) (/usr/share/texmf-dist/tex/latex/wrapfig/wrapfig.sty
+\wrapoverhang=\dimen173
+\WF@size=\dimen174
+\c@WF@wrappedlines=\count311
+\WF@box=\box55
+\WF@everypar=\toks26
+Package: wrapfig 2003/01/31  v 3.6
 ) (/usr/share/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count311
-\float@exts=\toks26
-\float@box=\box55
-\@float@everytoks=\toks27
-\@floatcapt=\box56
+\c@float@type=\count312
+\float@exts=\toks27
+\float@box=\box56
+\@float@everytoks=\toks28
+\@floatcapt=\box57
 ) (/usr/share/texmf-dist/tex/latex/enumitem/enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip55
-\enit@outerparindent=\dimen173
-\enit@toks=\toks28
-\enit@inbox=\box57
-\enit@count@id=\count312
-\enitdp@description=\count313
+\enit@outerparindent=\dimen175
+\enit@toks=\toks29
+\enit@inbox=\box58
+\enit@count@id=\count313
+\enitdp@description=\count314
 ) (/usr/share/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 (/usr/share/texmf-dist/tex/latex/caption/caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen174
-\captionmargin=\dimen175
-\caption@leftmargin=\dimen176
-\caption@rightmargin=\dimen177
-\caption@width=\dimen178
-\caption@indent=\dimen179
-\caption@parindent=\dimen180
-\caption@hangindent=\dimen181
+\caption@tempdima=\dimen176
+\captionmargin=\dimen177
+\caption@leftmargin=\dimen178
+\caption@rightmargin=\dimen179
+\caption@width=\dimen180
+\caption@indent=\dimen181
+\caption@parindent=\dimen182
+\caption@hangindent=\dimen183
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count314
-\c@continuedfloat=\count315
+\c@caption@flags=\count315
+\c@continuedfloat=\count316
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
+Package caption Info: wrapfig package is loaded.
 ) (/usr/share/texmf-dist/tex/latex/tools/array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
-\col@sep=\dimen182
-\ar@mcellbox=\box58
-\extrarowheight=\dimen183
-\NC@list=\toks29
+\col@sep=\dimen184
+\ar@mcellbox=\box59
+\extrarowheight=\dimen185
+\NC@list=\toks30
 \extratabsurround=\skip56
 \backup@length=\skip57
-\ar@cellbox=\box59
+\ar@cellbox=\box60
 ) (/usr/share/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count316
+\l__color_backend_stack_int=\count317
 ) (.build/auger_electron_spectoscopy.aux
 LaTeX Font Info:    Trying to load font information for T2A+cmr on input line 8
 .
@@ -539,28 +547,28 @@ Package babel Info: 'russian' activates 'russian' shorthands.
 )
 \openout1 = `auger_electron_spectoscopy.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Info: Redefining \th on input line 62.
-Package hyperref Info: Link coloring OFF on input line 62.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Info: Redefining \th on input line 63.
+Package hyperref Info: Link coloring OFF on input line 63.
 (.build/auger_electron_spectoscopy.out) (.build/auger_electron_spectoscopy.out)
 \@outlinefile=\write3
 \openout3 = `auger_electron_spectoscopy.out'.
@@ -601,17 +609,17 @@ Package hyperref Info: Link coloring OFF on input line 62.
 
 (/usr/share/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count317
-\scratchdimen=\dimen184
-\scratchbox=\box60
-\nofMPsegments=\count318
-\nofMParguments=\count319
-\everyMPshowfont=\toks30
-\MPscratchCnt=\count320
-\MPscratchDim=\dimen185
-\MPnumerator=\count321
-\makeMPintoPDFobject=\count322
-\everyMPtoPDFconversion=\toks31
+\scratchcounter=\count318
+\scratchdimen=\dimen186
+\scratchbox=\box61
+\nofMPsegments=\count319
+\nofMParguments=\count320
+\everyMPshowfont=\toks31
+\MPscratchCnt=\count321
+\MPscratchDim=\dimen187
+\MPnumerator=\count322
+\makeMPintoPDFobject=\count323
+\everyMPtoPDFconversion=\toks32
 ) (/usr/share/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -622,17 +630,17 @@ e
 ))
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 65.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 66.
 
 (/usr/share/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 65.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 66.
 
 (/usr/share/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Overfull \hbox (11.37961pt too wide) in paragraph at lines 80--81
+Overfull \hbox (11.37961pt too wide) in paragraph at lines 81--82
 [] \T2A/cmr/m/n/12 јна-лиз ќже-спектра поз-во-л€-ет по-лу-чать ин-фор-ма-цию не
 сколь-ких ти-пов. ¬о-первых,
  []
@@ -641,17 +649,65 @@ Overfull \hbox (11.37961pt too wide) in paragraph at lines 80--81
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts
 /enc/dvips/cm-super/cm-super-t2a.enc}]
-LaTeX Font Info:    Trying to load font information for T2A+cmtt on input line 
-89.
-(/usr/share/texmf-dist/tex/latex/cyrillic/t2acmtt.fd
-File: t2acmtt.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
-)
+<../../images/specroscopy.jpeg, id=16, 381.425pt x 228.855pt>
+File: ../../images/specroscopy.jpeg Graphic file (type jpg)
+<use ../../images/specroscopy.jpeg>
+Package pdftex.def Info: ../../images/specroscopy.jpeg  used on input line 109.
 
-Package caption Warning: Unused \captionsetup[figure] on input line 44.
-See the caption package documentation for explanation.
+(pdftex.def)             Requested size: 241.84843pt x 145.10829pt.
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.116 	
+        [2 <../../images/specroscopy.jpeg>]
+<../../images/specroscopy_2.jpeg, id=26, 578.16pt x 382.42876pt>
+File: ../../images/specroscopy_2.jpeg Graphic file (type jpg)
+<use ../../images/specroscopy_2.jpeg>
+Package pdftex.def Info: ../../images/specroscopy_2.jpeg  used on input line 15
+9.
+(pdftex.def)             Requested size: 290.22107pt x 191.96666pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
-Package caption Warning: Unused \captionsetup[table] on input line 45.
+Underfull \hbox (badness 10000) in paragraph at lines 163--164
+
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.168 	
+        [3]
+Overfull \hbox (37.64862pt too wide) in paragraph at lines 177--178
+[] \T2A/cmr/m/n/12 “а-ким об-ра-зом, ком-би-ни-ру€ эле-мент-ный ана-лиз и уг-ло
+-вые из-ме-ре-ни€, ќже-спектроскопи€
+ []
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.178 	
+        [4 <../../images/specroscopy_2.jpeg>]
+Overfull \hbox (26.96153pt too wide) in paragraph at lines 187--190
+[]\T2A/cmr/m/n/12 Briggs D., Seah M.P. \T2A/cmr/m/it/12 Practical Surface Analy
+sis by Auger and X-ray Photoelectron Spectroscopy\T2A/cmr/m/n/12 .
+ []
+
+
+Overfull \hbox (12.82817pt too wide) in paragraph at lines 195--198
+[]\T2A/cmr/m/n/12 Davis L.E., MacDonald N.C., Palmberg P.W. et al. \T2A/cmr/m/i
+t/12 Handbook of Auger Electron Spectroscopy\T2A/cmr/m/n/12 .
+ []
+
+
+Package caption Warning: Unused \captionsetup[table] on input line 46.
 See the caption package documentation for explanation.
 
 
@@ -659,8 +715,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.91 \end{document}
-                    [2] (.build/auger_electron_spectoscopy.aux)
+l.221 \end{document}
+                     [5] (.build/auger_electron_spectoscopy.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -670,26 +726,33 @@ ged.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 13964 strings out of 467525
- 215007 string characters out of 5425861
- 646922 words of memory out of 5000000
- 42711 multiletter control sequences out of 15000+600000
- 639271 words of font info for 73 fonts, out of 8000000 for 9000
+ 14086 strings out of 467525
+ 216895 string characters out of 5425861
+ 648113 words of memory out of 5000000
+ 42807 multiletter control sequences out of 15000+600000
+ 643357 words of font info for 84 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,8n,79p,1528b,463s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/
-texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texmf-dist/font
-s/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/a
-msfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfbx12
-00.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/sh
-are/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/texmf-dist/
-fonts/type1/public/cm-super/sfti1200.pfb></usr/share/texmf-dist/fonts/type1/pub
-lic/cm-super/sftt1200.pfb>
-Output written on .build/auger_electron_spectoscopy.pdf (2 pages, 143058 bytes)
+ 75i,8n,79p,1528b,475s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr
+/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmsy8.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.
+pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/share
+/texmf-dist/fonts/type1/public/cm-super/sfrm0600.pfb></usr/share/texmf-dist/fon
+ts/type1/public/cm-super/sfrm0800.pfb></usr/share/texmf-dist/fonts/type1/public
+/cm-super/sfrm1000.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1
+095.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/s
+hare/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb>
+Output written on .build/auger_electron_spectoscopy.pdf (5 pages, 296409 bytes)
 .
 PDF statistics:
- 62 PDF objects out of 1000 (max. 8388607)
- 39 compressed objects within 1 object stream
- 2 named destinations out of 1000 (max. 500000)
- 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 142 PDF objects out of 1000 (max. 8388607)
+ 96 compressed objects within 1 object stream
+ 22 named destinations out of 1000 (max. 500000)
+ 11 words of extra memory for PDF output out of 10000 (max. 10000000)
 
