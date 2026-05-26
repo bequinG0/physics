@@ -1,4 +1,4 @@
-PWD /home/bequ1n/sandbox/work-with-git/physics/texs/solid_state_physics
+PWD /home/bequ1n/Documents/physics/texs/solid_state_physics
 INPUT /usr/share/texmf-dist/web2c/texmf.cnf
 INPUT /var/lib/texmf/web2c/pdftex/pdflatex.fmt
 INPUT auger_electron_spectoscopy.tex
@@ -182,7 +182,7 @@ INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam5.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm5.tfm
-INPUT /usr/share/texmf-dist/fonts/tfm/lhcyr/lh-t2a/larm0700.tfm
+INPUT /home/bequ1n/.texlive/texmf-var/fonts/tfm/lh/lh-t2a/larm0700.tfm
 INPUT /home/bequ1n/.texlive/texmf-var/fonts/tfm/lh/lh-t2a/labx1200.tfm
 INPUT /var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map
 INPUT /usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t2a.enc
@@ -191,7 +191,7 @@ INPUT ../../images/specroscopy.jpeg
 INPUT ../../images/specroscopy.jpeg
 INPUT ../../images/specroscopy.jpeg
 INPUT ../../images/specroscopy.jpeg
-INPUT /usr/share/texmf-dist/fonts/tfm/lh/lh-t2a/larm1095.tfm
+INPUT /home/bequ1n/.texlive/texmf-var/fonts/tfm/lh/lh-t2a/larm1095.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmbx8.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmbx6.tfm
@@ -208,7 +208,7 @@ INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmex10.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
 INPUT /usr/share/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
-INPUT /usr/share/texmf-dist/fonts/tfm/lh/lh-t2a/lati1200.tfm
+INPUT /home/bequ1n/.texlive/texmf-var/fonts/tfm/lh/lh-t2a/lati1200.tfm
 INPUT .build/auger_electron_spectoscopy.aux
 INPUT .build/auger_electron_spectoscopy.out
 INPUT .build/auger_electron_spectoscopy.out
