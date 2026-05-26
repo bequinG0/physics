@@ -1,0 +1,168 @@
+% This Source Code Form is subject to the terms of the Mozilla Public
+% License, v. 2.0. If a copy of the MPL was not distributed with this
+% file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage[hyperfootnotes=false]{hyperref}
+\usepackage{geometry}
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{array}
+\usepackage{times}   % Times New Roman — как в Word-шаблоне
+
+% Поля как в хиральном документе (стандартные для Word)
+\geometry{
+	a4paper,
+	top=2.54cm,
+	bottom=2.54cm,
+	left=2.5cm,
+	right=2.5cm
+}
+
+% Отступ красной строки 1.27 см (стандарт Word)
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
+\linespread{1}       % одинарный интервал
+\pagenumbering{gobble}
+
+% Настройка подписей к рисункам и таблицам (как в хиральном документе)
+\usepackage[labelsep=space, justification=centering]{caption}
+\captionsetup[figure]{font=small, labelfont=bf, labelsep=space}
+\captionsetup[table]{font=small, labelfont=bf, labelsep=space}
+\renewcommand{\figurename}{Fig.}
+\renewcommand{\tablename}{Table}
+
+% Убираем точку после номера рисунка/таблицы
+\makeatletter
+\renewcommand{\fnum@figure}{\figurename~\thefigure}
+\renewcommand{\fnum@table}{\tablename~\thetable}
+\makeatother
+
+% Список литературы: квадратные скобки
+\makeatletter
+\renewcommand{\@biblabel}[1]{[#1]}
+\makeatother
+
+\begin{document}
+	
+	% Центрирование заголовка и авторов
+	\begin{center}
+		{\bfseries \large Analytical model of heat distribution in a high-power semiconductor laser based on experimental data}
+		
+		\vspace{12pt}
+		
+		\textbf{I. M. Kulikovskikh}$^{1,*}$, \textbf{G. O. Kornyshov}$^{2}$
+		
+		\vspace{6pt}
+		
+		$^{1}$Peter the Great St. Petersburg Polytechnic University\\
+		$^{2}$Ioffe Institute
+		
+		\vspace{6pt}
+		
+		$^{*}$corresponding author: kulikovskikh@bk.ru
+	\end{center}
+	
+	\vspace{12pt}
+	
+	\noindent\textbf{Abstract:} We present an analytical steady-state thermal model of a high-power AlGaAs/GaAs/InGaAs semiconductor laser. The model is based on experimental current–voltage and light–current characteristics and accounts for ohmic heating and non‑radiative recombination. The two‑dimensional heat conduction equation is solved by separation of variables, yielding the temperature field. The results show that AlGaAs cladding layers dominate the thermal resistance, and reducing their thickness is critical for improving heat dissipation. The model provides a tool for optimizing heterostructure design.
+	
+	\vspace{6pt}
+	
+	\noindent \textit{Introduction.} This work investigates the temperature distribution in a broad-area semiconductor laser based on an AlGaAs/GaAs heterostructure with InGaAs quantum wells.
+	
+	\noindent The power limitation of modern semiconductor lasers is associated with overheating of the semiconductor heterostructure. Heat is generated both by current flow due to ohmic resistance across the heterostructure layers and by non‑radiative recombination in the active region. Overheating leads to an increase in internal losses and a decrease in differential efficiency, ultimately resulting in device failure [1]. Constructing a theoretical model of heat dissipation in a high‑power continuous‑wave semiconductor laser will improve prediction of its limiting characteristics. The obtained results can be used to optimize layer thicknesses in the heterostructure of new high‑power lasers.
+	
+	\noindent \textit{Problem statement.} We study the temperature distribution in a broad‑area semiconductor laser with a stripe width of 100 µm and a total chip width of 0.4 mm; length 3 mm. The laser heterostructure with two quantum wells in the active region was grown by MOCVD on a GaAs substrate [1]. The active region, located in the middle of the GaAs waveguide, is surrounded by AlGaAs cladding layers. An additional passive waveguide is used to suppress high‑order modes when broadening the main waveguide [2], but it also affects the efficiency of heat removal from the active region. The layer design is shown in Table 1.
+	
+	\begin{table}[h!]
+		\centering
+		\caption{Heterostructure design}
+		\begin{tabular}{|l|c|}
+			\hline
+			Layer composition & Thickness \\
+			\hline
+			p-GaAs & 170 nm \\
+			p-Al$_{0.25}$Ga$_{0.75}$As & 350 nm \\
+			p-Al$_{0.25}$Ga$_{0.75}$As & 150 nm \\
+			GaAs & 650 nm \\
+			In$_{0.4}$Ga$_{0.6}$As & ~1 nm \\
+			GaAs & 40 nm \\
+			In$_{0.4}$Ga$_{0.6}$As & ~1 nm \\
+			GaAs & 650 nm \\
+			n-Al$_{0.25}$Ga$_{0.75}$As & 250 nm \\
+			n-GaAs & 220 nm \\
+			n-Al$_{0.25}$Ga$_{0.75}$As & 1200 nm \\
+			\hline
+		\end{tabular}
+	\end{table}
+	
+	\noindent \textit{Analytical solution.} We present an analytical solution of the heat conduction equation in a two‑dimensional profile of a operating laser [3]. This dimensionality will later allow inclusion of external transverse perturbations. There are two types of heat sources in the system: heating from non‑radiative recombination in the active region and ohmic heating in each layer. Both depend on the current \(I\) flowing through the heterostructure layers. The total heat dissipated by the laser was determined from experimental current–voltage and light–current characteristics as the difference between the total electrical power and the optical output power. A constant‑temperature plane is assumed at the GaAs substrate, modeled as a heat sink; heat exchange with room‑temperature air is assumed at the top p‑contact. The left and right walls of the system are thermally insulated.
+	
+	\noindent We divide the structure into 9 layers, numbered from n‑AlGaAs (Si‑doped) to p‑GaAs (Zn‑doped). In the \(i\)-th layer, the heat conduction equation is written as:
+	
+	\begin{equation}
+		\frac{\partial^2 T_i}{\partial x^2} + \frac{\partial^2 T_i}{\partial y^2} = -\frac{q_i}{k_i}
+	\end{equation}
+	
+	where \(q_i\) is the volumetric heat generation rate in the \(i\)-th layer, and \(k_i\) is the thermal conductivity of the \(i\)-th layer.
+	
+	\noindent The values of \(q_i\) were calculated based on experimental current–voltage and light–current characteristics of the laser [1]. For each layer, ohmic losses (\(j^2\rho_i\), where \(j\) is the current density and \(\rho_i\) is the electrical resistivity) and the volumetric power of non‑radiative recombination in the active region were determined. The total heat flux in the \(i\)-th layer was found as \(q_i = P_{\text{heat},i} / V_i\), where \(P_{\text{heat},i}\) is the power dissipated in that layer and \(V_i\) is its volume. Thermal conductivities \(k_i\) were taken from literature [1,4]. For AlGaAs layers, the Afromowitz approximation [4] was used, which accounts for the solid solution composition.
+	
+	\noindent Continuity conditions for temperature and heat flux at layer interfaces are:
+	
+	\begin{equation}
+		\begin{cases}
+			T_i(x, y_i) = T_{i-1}(x, y_i) \\[2mm]
+			k_i \dfrac{\partial T_i}{\partial y}(x, y_i) = k_{i-1} \dfrac{\partial T_{i-1}}{\partial y}(x, y_i)
+		\end{cases}
+	\end{equation}
+	
+	\noindent There is no heat flux at the semiconductor‑air interface, which defines the boundary conditions at \(x=0\) and \(x=w\). The heat sink is maintained at a constant temperature of 293 K using a Peltier element and a temperature sensor placed as close as possible to the chip, providing constant feedback. This gives the boundary condition at \(y = y_0\). At the top boundary \(y = h\), heat exchange with room‑temperature air is modeled using the heat transfer coefficient of air (\(\alpha\)). Thus, the boundary conditions are:
+	
+	\begin{equation}
+		\begin{cases}
+			\left( k_9\dfrac{\partial T_9}{\partial y} - \alpha T_9 \right)(x, h) = -293\,\alpha \\[2mm]
+			T_1(x, y_0) = 293 \\[2mm]
+			\left. \dfrac{\partial T_i}{\partial x}\right|_{x=0,\,w} = 0
+		\end{cases}
+	\end{equation}
+	
+	\noindent We seek the solution as a sum of a particular solution of the inhomogeneous equation and the general solution of the homogeneous equation. Using separation of variables (Fourier method), we obtain the general form:
+	
+	\begin{equation}
+		T_i(x, y) = -\frac{q_i}{2k_i} y^2 + C_1^{(i)} y + C_2^{(i)} + \sum_{n=1}^{\infty} \left( A_n^{(i)} \sinh\frac{\pi n y}{w} + B_n^{(i)} \cosh\frac{\pi n y}{w} \right) \cos\frac{\pi n x}{w}
+	\end{equation}
+	
+	\noindent The coefficients \(C_1^{(i)}\), \(C_2^{(i)}\), \(A_n^{(i)}\), \(B_n^{(i)}\) are determined from the continuity conditions (2) and boundary conditions (3). For each part (particular inhomogeneous and general homogeneous), a system of 18 equations for the coefficients is constructed. Both systems are consistent and solved numerically.
+	
+	\noindent \textit{Results and conclusions.} The obtained solution models the temperature in the profile as a scalar field of coordinates. Temperature field values were calculated for a current \(I = 10\) A, with a thermal power of 8.7 W. The obtained distribution is shown in Figure 1.
+	
+	\begin{figure}[h!]
+		\centering
+		\includegraphics[width=0.85\textwidth]{thermal_map.png}  % replace with actual file name
+		\caption{Temperature distribution in the laser profile at pump current \(I = 10\) A.}
+	\end{figure}
+	
+	\noindent It is evident that the AlGaAs cladding layers contribute most to the overheating of the active region. The temperature drop across the 1200 nm thick n‑Al\(_{0.25}\)Ga\(_{0.75}\)As:Si layer is ~10 K, and across the 250 nm thick n‑Al\(_{0.25}\)Ga\(_{0.75}\)As:Si layer ~5 K, while the total temperature difference between the heat sink and the active region is ~17 K.
+	
+	\noindent Heat distribution modeling shows that the additional GaAs layer does not deteriorate the thermal conductivity of the heterostructure. Since AlGaAs has lower thermal conductivity compared to GaAs, the thickness of the first layer should be reduced, bringing the active region closer to the heat sink. The results of this modeling will be verified experimentally for different thicknesses and compositions of the heterostructure layers between the active region and the heat sink.
+	
+	\vspace{12pt}
+	\noindent \textbf{References}
+	\begin{enumerate}
+		\item Payusov A.S., Beckman A.A., Kornyshov G.O., Shernyakov Yu.M., Mintairov S.A., Kalyuzhnyy N.A., Kulagina M.M., Maximov M.V., Gordeev N.Yu. Reducing thermal resistance of high-power semiconductor diode lasers with coupled waveguides. \textit{Optics \& Laser Technology}, 2023, Vol. 164, p. 109484.
+		
+		\item Gordeev N.Yu., Payusov A.S., Shernyakov Yu.M., Mintairov S.A., Kalyuzhnyy N.A., Kulagina M.M., Maximov M.V. Mode engineering in lasers based on coupled large optical cavities. \textit{Applied Physics Letters}, 2017, Vol. 110, No. 13, p. 131103.
+		
+		\item Casey H., Panish M. \textit{Heterostructure Lasers}, 2nd ed., Vol. 2, New York: Academic Press, 1978.
+		
+		\item Afromowitz M.A. Thermal conductivity of Ga\(_{1-x}\)Al\(_{x}\)As alloys. \textit{Journal of Applied Physics}, 1973, Vol. 44, No. 3, pp. 1292‑1294.
+	\end{enumerate}
+	
+\end{document}
