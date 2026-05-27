@@ -285,5 +285,30 @@
 		n_e = -\frac{1}{V}\frac{\partial\Omega_t}{\partial\mu} = \frac{g}{12\pi^2\hbar^3 c^3} \left[ 4\mu^3 + 4\pi^2 T^2 \mu \right] = \frac{g\mu}{3\pi^2\hbar^3 c^3} \left[ \mu^2 + \pi^2 T^2 \right] \quad \blacksquare
 	\end{equation}
 	
+	\textbf{Задача Б4.} Имеется идеальный одномерный ультрарелятивистский ферми-газ
+	(т.е. частицы движутся только вдоль оси $Ox$ и $\varepsilon = pc$).
+	Найти связь концентрации $n$ с химическим потенциалом $\mu$.
+	При $T \ll \mu$ найти теплоемкость $C_V$ и первые поправки по температуре $T$ для энергии $E$ и давления $p$.
+	Возможна ли бозе-конденсация в идеальном одномерном ультрарелятивистском бозе-газе?
 	
+	\quad \textbf{Решение.} Распишем гран-потенциал: 
+	
+	\begin{equation}
+		\Omega = -T\displaystyle\sum\limits_k \ln\left(1 + e^{\frac{\mu - \varepsilon_k}{T}}\right) 
+	\end{equation}
+	
+	\quad В соотношение (35) подставляем энергию из условия задачи и переходим к интегралу по импульсам:
+	
+	\begin{equation}
+		\Omega = -\dfrac{gTV}{2\pi \hbar} \displaystyle\int\limits_{0}^{\infty} \ln\left(1 + e^{\frac{\mu - pc}{T}}\right) dp \quad \displaystyle\int\limits_{0}^{\infty} \ln(1+e^{\frac{\mu - pc}{T}}) dp = \dfrac{1}{cT} \displaystyle\int\limits_{0}^{\infty} \dfrac{\varepsilon d\varepsilon}{e^{\frac{\varepsilon - \mu}{T}} + 1}  
+	\end{equation}
+	
+	\begin{equation}
+		\Omega = -\dfrac{gV}{2\pi\hbar c} \displaystyle\int\limits_{0}^{\infty} \dfrac{\varepsilon d\varepsilon}{e^{\frac{\varepsilon - \mu}{T}} + 1}
+	\end{equation}
+	
+	\textbf{Задача Б6.} Решить задачу 141 из раздела IV из Л.Г. Гречко, В.И. Сугаков, О.Ф. Томасевич, А.М. Федоренко ``Сборник задач по теоретической физике'' М. 1984.
+	
+	Ширина запрещенной зоны в полупроводнике $E_g$, донорный и акцепторный уровни отстоят от нижнего края зоны проводимости на величины $E_1$ и $E_2$ соответственно. Определить химический потенциал для этого полупроводника, если электроны в зоне проводимости и дырки в валентной зоне подчиняются классической статистике. Концентрация акцепторов $n_2$, доноров $n_1$; эффективная масса электрона $m_n$, дырки $m_p$. Рассмотреть случай донорного полупроводника ($n_2 = 0$; $E_g \gg E_1$).
+		
 \end{document}
