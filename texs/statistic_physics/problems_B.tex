@@ -307,6 +307,42 @@
 		\Omega = -\dfrac{gV}{2\pi\hbar c} \displaystyle\int\limits_{0}^{\infty} \dfrac{\varepsilon d\varepsilon}{e^{\frac{\varepsilon - \mu}{T}} + 1}
 	\end{equation}
 	
+	\quad В случае вырождения работает приближение Зоммерфельда: $T\ll\mu$
+	
+	\begin{equation}
+		\displaystyle\int\limits_{0}^{\infty} \dfrac{\varepsilon d\varepsilon}{e^{\frac{\varepsilon - \mu}{T}} + 1} \approx \displaystyle\int\limits_{0}^{\mu} \varepsilon d\varepsilon + \dfrac{\pi^2}{6} T^2, \quad \Omega = -\dfrac{gV}{2\pi \hbar c} \left(\dfrac{\mu^2}{2} + \dfrac{\pi^2 }{6}T^2\right) 
+	\end{equation}
+	
+	\begin{equation}
+		n\cdot V = N = -\left(\dfrac{\partial \Omega}{\partial \mu}\right)_{V, T} \quad n = -\dfrac{1}{V} \left(\dfrac{\partial \Omega}{\partial \mu}\right)_{V, T}
+	\end{equation}
+	
+	\begin{equation}
+		-\left(\dfrac{\partial \Omega}{\partial \mu}\right)_{V, T} = \dfrac{gV\mu}{2\pi\hbar c} \quad \implies \quad n = \dfrac{g\mu}{2\pi\hbar c}
+	\end{equation}
+	
+	\quad Теперь определим теплоёмкость: 
+	
+	\begin{equation}
+		C_v = -T\left(\dfrac{\partial^2 \Omega}{\partial T^2}\right)_{V, \mu} \quad \dfrac{\partial^2 \Omega}{\partial T^2} = - \dfrac{\pi g V}{6\hbar c} \quad C_v = \dfrac{\pi g TV}{6\hbar c}
+	\end{equation}
+	
+	\quad Давление и энергия: 
+	
+	\begin{equation}
+		P = -\dfrac{\Omega}{V} = \dfrac{g}{2\pi\hbar c} \left(\dfrac{\mu^2}{2} + \dfrac{\pi^2 T^2}{6}\right)
+	\end{equation}
+	
+	\begin{equation}
+		\Omega = E - TS - \mu N \quad \Leftrightarrow \quad E = \Omega - T\left(\dfrac{\partial \Omega}{\partial T}\right)_{V, \mu} - \mu \left(\dfrac{\partial \Omega}{\partial \mu}\right)_{T, V}
+	\end{equation}
+	
+	\begin{equation}
+		E = \dfrac{gV}{2\hbar c} \left(\dfrac{\mu^2}{2\pi} + \dfrac{\pi T^2}{6}\right) \quad \blacksquare
+	\end{equation}
+	
+	
+	
 	\textbf{Задача Б6.} Решить задачу 141 из раздела IV из Л.Г. Гречко, В.И. Сугаков, О.Ф. Томасевич, А.М. Федоренко ``Сборник задач по теоретической физике'' М. 1984.
 	
 	Ширина запрещенной зоны в полупроводнике $E_g$, донорный и акцепторный уровни отстоят от нижнего края зоны проводимости на величины $E_1$ и $E_2$ соответственно. Определить химический потенциал для этого полупроводника, если электроны в зоне проводимости и дырки в валентной зоне подчиняются классической статистике. Концентрация акцепторов $n_2$, доноров $n_1$; эффективная масса электрона $m_n$, дырки $m_p$. Рассмотреть случай донорного полупроводника ($n_2 = 0$; $E_g \gg E_1$).
