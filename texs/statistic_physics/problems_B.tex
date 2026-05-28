@@ -341,10 +341,44 @@
 		E = \dfrac{gV}{2\hbar c} \left(\dfrac{\mu^2}{2\pi} + \dfrac{\pi T^2}{6}\right) \quad \blacksquare
 	\end{equation}
 	
-	
-	
 	\textbf{Задача Б6.} Решить задачу 141 из раздела IV из Л.Г. Гречко, В.И. Сугаков, О.Ф. Томасевич, А.М. Федоренко ``Сборник задач по теоретической физике'' М. 1984.
 	
 	Ширина запрещенной зоны в полупроводнике $E_g$, донорный и акцепторный уровни отстоят от нижнего края зоны проводимости на величины $E_1$ и $E_2$ соответственно. Определить химический потенциал для этого полупроводника, если электроны в зоне проводимости и дырки в валентной зоне подчиняются классической статистике. Концентрация акцепторов $n_2$, доноров $n_1$; эффективная масса электрона $m_n$, дырки $m_p$. Рассмотреть случай донорного полупроводника ($n_2 = 0$; $E_g \gg E_1$).
+	
+	\quad \textbf{Решение.}   Так как по условию задачи частицы распределены классически, то можно считать, что в зоне проводимости и в валентной зоне частицы распределен по Больцману: 
+	
+	\begin{equation}
+		\overline{n}_k = e^{\frac{\mu - \overline{\varepsilon}_k}{T}} = \dfrac{1}{V}\displaystyle\sum\limits_k e^{\frac{\mu - \varepsilon_k}{T}} \to \overline{n} = \dfrac{g}{V} V e^{\frac{\mu}{T}}\displaystyle\int\limits_{0}^{\infty}   e^{-\frac{p^2}{2mT}} \dfrac{d^3 \underline{p}}{(2\pi\hbar)^3}
+	\end{equation}
+	
+	\begin{center}
+		$\displaystyle\int\limits_{0}^{\infty}   e^{-\frac{p^2}{2mT}} \dfrac{d^3 \underline{p}}{(2\pi\hbar)^3} = \dfrac{1}{\left(2\pi\hbar\right)^3}\displaystyle\int\limits_{0}^{2\pi} d\varphi \displaystyle\int\limits_{0}^{\pi} \sin\theta d\theta \displaystyle\int\limits_{0}^{\infty} p^2 e^{-\frac{p^2}{2mT}}dp = \dfrac{4\pi}{\left(2\pi\hbar\right)^3} \displaystyle\int\limits_{0}^{\infty} p^2 e^{-\frac{p^2}{2mT}}dp $
 		
+		$\displaystyle\int\limits_{0}^{\infty} p^2 e^{-\frac{p^2}{2mT}}dp = (2mT)^{\frac{3}{2}} \displaystyle\int\limits_{0}^{\infty} t^2 e^{-t^2} dt = \dfrac{\left(2mT\right)^{\frac{3}{2}}}{2}  \displaystyle\int\limits_{0}^{\infty} z^{\frac{1}{2}} e^{-z} dz = \dfrac{\left(2mT\right)^{\frac{3}{2}}}{2} \Gamma\left(\dfrac{3}{2}\right)$
+	\end{center}
+	
+	\begin{equation}
+		\overline{n} = \dfrac{4\pi}{\left(2\pi\hbar\right)^3}\dfrac{g\left(2mT\right)^{\frac{3}{2}}}{2} \Gamma\left(\dfrac{3}{2}\right) e^{\frac{\mu}{T}} = g\left(\dfrac{mT}{2\pi\hbar^2}\right)^\frac{3}{2} e^\frac{\mu}{T}
+	\end{equation}
+		
+	\quad Теперь, распишем концентрации электронов и дырок: 
+	
+	\begin{equation}
+		\varepsilon_-  = \dfrac{p^2}{2m} + E_c , \quad \varepsilon_+ = \dfrac{p^2}{2m} + E_c 
+	\end{equation}
+	
+	\begin{center}
+		$E_c - E_1 = E_d$ \quad $E_c - E_2 = E_a$
+		
+		где $E_c$ -- нижний край зоны проводимости.
+	\end{center}
+	
+	\begin{equation}
+		n_+ = g\left(\dfrac{m_+ T}{2\pi \hbar^2}\right)^\frac{3}{2} e^\frac{\mu - E_v}{T}, \quad n_- = g\left(\dfrac{m_- T}{2\pi \hbar^2}\right)^\frac{3}{2} e^\frac{\mu - E_c}{T}
+	\end{equation}
+	
+	\begin{center}
+		где $E_v$ -- верхний край валентной зоны.
+	\end{center}
+	
 \end{document}
