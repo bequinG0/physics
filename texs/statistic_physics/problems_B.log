@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.5.11)  29 MAY 2026 00:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.5.11)  29 MAY 2026 10:11
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -674,6 +674,12 @@ een already used, duplicate ignored
                    \relax 
 l.349 	
         [5]
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.410 	\end{equation}
+                      [6]
 
 Package caption Warning: Unused \captionsetup[figure] on input line 45.
 See the caption package documentation for explanation.
@@ -687,8 +693,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
 een already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.384 \end{document}
-                     [6] (./problems_B.aux)
+l.424 \end{document}
+                     [7] (./problems_B.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -697,8 +703,8 @@ Package rerunfilecheck Info: File `problems_B.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 14046 strings out of 468980
- 215476 string characters out of 5462461
+ 14054 strings out of 468980
+ 215564 string characters out of 5462461
  655784 words of memory out of 5000000
  42505 multiletter control sequences out of 15000+600000
  633987 words of font info for 60 fonts, out of 8000000 for 9000
@@ -717,10 +723,10 @@ b></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/s
 hare/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb></usr/share/texmf
 -dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/share/texmf-dist/fonts/typ
 e1/public/cm-super/sfrm1200.pfb>
-Output written on problems_B.pdf (6 pages, 197853 bytes).
+Output written on problems_B.pdf (7 pages, 202316 bytes).
 PDF statistics:
- 168 PDF objects out of 1000 (max. 8388607)
- 128 compressed objects within 2 object streams
- 54 named destinations out of 1000 (max. 500000)
+ 183 PDF objects out of 1000 (max. 8388607)
+ 142 compressed objects within 2 object streams
+ 62 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 

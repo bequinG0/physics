@@ -374,11 +374,51 @@
 	\end{center}
 	
 	\begin{equation}
-		n_+ = g\left(\dfrac{m_+ T}{2\pi \hbar^2}\right)^\frac{3}{2} e^\frac{\mu - E_v}{T}, \quad n_- = g\left(\dfrac{m_- T}{2\pi \hbar^2}\right)^\frac{3}{2} e^\frac{\mu - E_c}{T}
+		n_+ = g\left(\dfrac{m_+ T}{2\pi \hbar^2}\right)^\frac{3}{2} e^\frac{E_v-\mu}{T}, \quad n_- = g\left(\dfrac{m_- T}{2\pi \hbar^2}\right)^\frac{3}{2} e^\frac{\mu - E_c}{T}
 	\end{equation}
 	
 	\begin{center}
 		где $E_v$ -- верхний край валентной зоны.
 	\end{center}
+	
+	\quad Поскольку в задаче есть примеси, необходимо произвести расчёт их концентрации. В данном случае воспользуемся статистикой Больцмана, т.к. это диктует условие задачи:
+	
+	\begin{equation}
+		n_d = n_1 e^{\frac{\mu - E_d}{T}}, \quad E_d = E_c - E_1,
+	\end{equation}
+	\begin{equation}
+		p_a = n_2 e^{\frac{E_a - \mu}{T}}, \quad E_a = E_c - E_2.
+	\end{equation}
+	
+	\quad Рассмотрим случай донорного полупроводника ($n_2 = 0$, $E_g \gg E_1$). В этом случае дырок в валентной зоне пренебрежимо мало: $n_+ \approx 0$. Уравнение электронейтральности сводится к балансу электронов:
+	\begin{equation}
+		n_- + n_d = n_1,
+	\end{equation}
+	где $n_d$ — концентрация электронов, оставшихся на донорах. В классической статистике для дискретного уровня донора вероятность его заполнения электроном есть $e^{(\mu - E_d)/T}$, откуда
+	\begin{equation}
+		n_d = n_1 e^{\frac{\mu - E_d}{T}}.
+	\end{equation}
+	
+	Подставляем выражения для $n_-$ и $n_d$:
+	\begin{equation}
+		g\left(\dfrac{m_- T}{2\pi \hbar^2}\right)^{3/2} e^{\frac{\mu - E_c}{T}} + n_1 e^{\frac{\mu - E_c + E_1}{T}} = n_1.
+	\end{equation}
+	
+	Выносим общий множитель $e^{(\mu - E_c)/T}$:
+	\begin{equation}
+		e^{\frac{\mu - E_c}{T}} \left( g\left(\dfrac{m_- T}{2\pi \hbar^2}\right)^{3/2} + n_1 e^{\frac{E_1}{T}} \right) = n_1.
+	\end{equation}
+	
+	Обозначим $N_c = g\left(\dfrac{m_- T}{2\pi \hbar^2}\right)^{3/2}$ (эффективная плотность состояний в зоне проводимости). Тогда
+	\begin{equation}
+		e^{\frac{\mu - E_c}{T}} = \frac{n_1}{N_c + n_1 e^{E_1/T}}.
+	\end{equation}
+	
+	Отсюда находим химический потенциал:
+	\begin{equation}
+		\mu = E_c + T \ln \frac{n_1}{N_c + n_1 e^{E_1/T}}.
+	\end{equation}
+	
+	\quad \textbf{Ответ:} $\mu = E_c + T \ln \dfrac{n_1}{N_c + n_1 e^{E_1/T}}$, где $N_c = g\left(\dfrac{m_- T}{2\pi \hbar^2}\right)^{3/2}$. Для невырожденного электронного газа $g = 2$.
 	
 \end{document}

@@ -1,0 +1,357 @@
+% This Source Code Form is subject to the terms of the Mozilla Public
+% License, v. 2.0. If a copy of the MPL was not distributed with this
+% file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage[hyperfootnotes=false]{hyperref}
+\usepackage{geometry}
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{array}
+\geometry{
+	a4paper,
+	top=24mm,
+	bottom=30mm,
+	left=20mm,
+	right=20mm
+}
+
+\newcommand{\blfootnote}[1]{%
+	\begingroup
+	\renewcommand{\thefootnote}{}%
+	\footnote{#1}%
+	\addtocounter{footnote}{-1}%
+	\endgroup
+}
+
+% Отступ первой строки абзаца 1 см
+\setlength{\parindent}{1cm}
+\setlength{\parskip}{0pt}
+\linespread{1}                 % одинарный интервал
+
+% Отключение нумерации страниц
+\pagenumbering{gobble}
+
+% Настройка подписей рисунков и таблиц
+% Используем \caption* для отключения точки, но оставляем обычный \caption
+\usepackage[labelsep=space, justification=centering]{caption}
+\captionsetup[figure]{font=small}   % small = 11pt при 12pt основного шрифта
+\captionsetup[table]{font=small}
+\renewcommand{\figurename}{Рис.}
+\renewcommand{\tablename}{Табл.}
+
+% Убираем точку в конце подписи (переопределяем \caption)
+\usepackage{etoolbox}
+\makeatletter
+\renewcommand{\fnum@figure}{\figurename~\thefigure}
+\renewcommand{\fnum@table}{\tablename~\thetable}
+\apptocmd{\@caption}{\def\@captionheadfont{\normalfont}\def\@captionfont{\normalfont}}{}{}
+\makeatother
+
+% Настройка списка литературы
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}   % нумерация "1.", "2."
+\makeatother
+
+\begin{document}
+	
+	\maketitle
+	
+	\section*{Глава 5. Применение специальных функций}
+	\begin{enumerate}
+		\item \textbf{Метод Фурье в уравнении Лапласа в сферической системе координат.} 
+		\begin{itemize}
+			\item Фундаментальное решение для уравнения Лапласа $\Delta U(r) = 0$ в случае сферической симметрии ($U_0(r)=1/r$).
+			\item Разделение переменных для $\Delta U(r,\vartheta)=0$ при азимутальной симметрии.
+			\item Полиномы Лежандра. Уравнение для полиномов Лежандра. Собственные числа.
+			\item Общее решение: $U(r, \vartheta) = \sum_{l=0}^{\infty} \left[ A_l r^l + \frac{B_l}{r^{l+1}} \right] P_l(\cos \vartheta)$.
+		\end{itemize}
+		
+		\item \textbf{Разделение переменных в уравнении Лапласа в сферической системе координат (общий случай).} 
+		\begin{itemize}
+			\item Представление решения $U(r, \vartheta, \alpha) = R(r) \Theta(\vartheta) \Phi(\alpha)$.
+			\item Однозначные собственные функции оператора $\hat{l}_z = -i \frac{\partial}{\partial \alpha}$.
+			\item Уравнение для присоединенных полиномов Лежандра $P_l^m(\cos \vartheta)$.
+			\item Сферические гармоники $Y_{lm}(\vartheta, \alpha)$: определение, явный вид для $l=0,1$, ортогональность.
+			\item Оператор Лапласа в сферической системе координат: $\Delta = \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial}{\partial r} \right) - \frac{\hat{l}^2}{r^2}$.
+			\item Общее решение: $U(r, \vartheta, \alpha) = \sum_{l=0}^{\infty} \sum_{m=-l}^{l} \left[ A_{lm} r^l + \frac{B_{lm}}{r^{l+1}} \right] Y_{lm}(\vartheta, \alpha)$.
+			\item Теорема сложения для сферических гармоник.
+		\end{itemize}
+		
+		\item \textbf{Задачи электростатики с проводящей сферой.}
+		\begin{enumerate}
+			\item Заземленная сфера радиуса $b$ и точечный заряд $e_0$ на расстоянии $r_0 > b$ от центра.
+			\item Сфера радиуса $b$ в однородном внешнем поле (или с поверхностной плотностью $\sigma = \sigma_0 \cos \vartheta$).
+		\end{enumerate}
+		
+		\item \textbf{Метод Фурье в уравнении Лапласа в цилиндрической системе координат.}
+		\begin{itemize}
+			\item Фундаментальное решение в случае трансляционной симметрии: $U(\rho) = \ln(1/\rho)$.
+			\item Разделение переменных: $U(\rho, \alpha) = R(\rho) \Phi(\alpha)$. Собственные функции $\Phi(\alpha) = \{\cos(m\alpha), \sin(m\alpha)\}$.
+			\item Решение внутренней ($\rho < b$) и внешней ($\rho > b$) задачи Дирихле для бесконечного цилиндра.
+		\end{itemize}
+		
+		\item \textbf{Явный вид решения задачи Дирихле для бесконечного цилиндра.}
+		\begin{itemize}
+			\item Решение в виде ряда: $U(\rho, \alpha) = \frac{a_0}{2} + \sum_{m=1}^\infty \left(\frac{\rho}{b}\right)^m (a_m \cos(m\alpha) + b_m \sin(m\alpha))$.
+			\item Выражение решения в виде интеграла Пуассона (квадратура).
+		\end{itemize}
+		
+		\item \textbf{Краевая задача для уравнения Лапласа в ограниченном цилиндре (электростатика).}
+		\begin{itemize}
+			\item Условия: основания заземлены ($U(\rho,0)=0, U(\rho, H)=0$), боковая поверхность имеет потенциал $U(b, z) = V_0$.
+			\item Решение: $U(\rho, z) = \sum_{n=1}^{\infty} C_n I_0\left(\frac{\pi n \rho}{H}\right) \sin\left(\frac{\pi n z}{H}\right)$. Нахождение $C_n$.
+		\end{itemize}
+		
+		\item \textbf{Краевая задача для стационарного температурного поля в ограниченном цилиндре.}
+		\begin{itemize}
+			\item Условия: $U(\rho,0)=0$, боковая поверхность $U(b,z)=0$, верхнее основание $U(\rho, H) = f(\rho)$.
+			\item Решение: $U(\rho, z) = \sum_{n=1}^{\infty} A_n J_0\left(\frac{\mu_n \rho}{b}\right) \text{sh}\left(\frac{\mu_n z}{b}\right)$, где $\mu_n$ — корни $J_0(\mu_n)=0$.
+			\item Ортогональность и нормировка функций $J_0(\mu_n \rho/b)$. Вычисление $A_n$.
+		\end{itemize}
+		
+		\item \textbf{Нестационарные задачи теплопроводности в цилиндре и шаре.}
+		\begin{enumerate}
+			\item Остывание бесконечного цилиндра с нулевой температурой на границе и начальным распределением $f(\rho) = T_0(1-\rho^2/b^2)$.
+			\item Метод Гринберга для цилиндра (граничные условия III рода).
+			\item Остывание однородного шара. Решение через вспомогательную функцию $\chi = rU(r,\tau)$.
+		\end{enumerate}
+		
+		\item \textbf{Колебания круглой мембраны.}
+		\begin{itemize}
+			\item Уравнение осесимметричных колебаний.
+			\item Разделение переменных: $U(\rho, t) = R(\rho) T(t)$.
+			\item Решение: $U(\rho, t) = \sum_{n=1}^{\infty} \left[ A_n \cos\left(\frac{\mu_n s t}{b}\right) + B_n \sin\left(\frac{\mu_n s t}{b}\right) \right] J_0\left(\frac{\mu_n \rho}{b}\right)$. Нахождение $A_n, B_n$.
+		\end{itemize}
+		
+		\item \textbf{Краевая задача для уравнения Гельмгольца в бесконечном цилиндре.}
+		\begin{itemize}
+			\item Уравнение: $\Delta U(\rho, \alpha) + k^2 U(\rho, \alpha) = 0$.
+			\item Разделение переменных: $U(\rho, \alpha) = R(\rho) \Phi(\alpha)$.
+			\item Решение: $U(\rho, \alpha) = \sum_{n=0}^{\infty} (A_n \cos(n\alpha) + B_n \sin(n\alpha)) J_n(k_\perp \rho)$.
+			\item Вычисление коэффициентов из граничного условия $U(b, \alpha)=f(\alpha)$.
+		\end{itemize}
+		
+		\item \textbf{Разделение переменных в уравнении Гельмгольца в сферической системе координат.}
+		\begin{itemize}
+			\item Радиальное уравнение и замена $R_l(r) = \frac{\chi(r)}{r}$.
+			\item Сведение к уравнению Бесселя. Понятие сферической функции Бесселя $j_l(kr) = \sqrt{\frac{\pi}{2kr}} J_{l+1/2}(kr)$.
+		\end{itemize}
+		
+		\item \textbf{Разложение плоской волны по сферическим функциям.}
+		\begin{itemize}
+			\item Формула: $e^{i\vec{k}\vec{r}} = \sum_{l=0}^{\infty} i^l (2l+1) j_l(kr) P_l(\cos \theta)$.
+			\item Вывод уравнения для коэффициентов разложения.
+			\item Нахождение константы разложения.
+		\end{itemize}
+		
+		\item \textbf{Задача Штурма-Лиувилля для двумерной потенциальной ямы.}
+		\begin{itemize}
+			\item Разделение переменных в цилиндрических координатах.
+			\item Уравнение для радиальной функции. Нахождение основного состояния ($M=0$).
+			\item Сшивка решений (функции Бесселя и Макдональда) и трансцендентное уравнение для энергии.
+			\item Мелкая яма ($k_0 b \ll 1$).
+		\end{itemize}
+		
+		\item \textbf{Задача Штурма-Лиувилля для трехмерной сферической ямы.}
+		\begin{itemize}
+			\item Уравнение для радиальной функции, сведение к уравнению для $\chi(r) = rR(r)$.
+			\item Энергия основного состояния ($l=0$). Сшивка решений.
+			\item Условие существования связанного состояния в трехмерной яме ($V_0 > \pi^2 \hbar^2 / (8 m b^2)$).
+		\end{itemize}
+	\end{enumerate}
+	
+	\section*{Глава 6. Интегральные преобразования}
+	\begin{enumerate}
+		\setcounter{enumi}{14}
+		\item \textbf{Формулы Сохоцкого.}
+		\begin{itemize}
+			\item Определение главного значения интеграла.
+			\item Функции Гейзенберга $\delta_+(x)$, $\delta_-(x)$ и их связь с дельта-функцией.
+			\item Формулировка соотношения: $\frac{1}{x \pm i0} = \text{V.p.}\frac{1}{x} \mp i\pi \delta(x)$.
+		\end{itemize}
+		
+		\item \textbf{Интегральные преобразования Фурье.}
+		\begin{itemize}
+			\item Скалярное произведение и норма в $L_2$.
+			\item Собственные функции оператора импульса: $e^{ikx}$.
+			\item Разложение функции в интеграл Фурье. Прямое и обратное преобразования.
+			\item Равенство Парсеваля.
+		\end{itemize}
+		
+		\item \textbf{Локализация функций в координатном и частотном пространствах. Соотношение неопределенностей.}
+		\begin{itemize}
+			\item Определение центров локализации $x_c$, $k_c$.
+			\item Определение протяженностей $\Delta x$, $\Delta k$.
+			\item Доказательство теоремы: $\Delta x \cdot \Delta k \ge 1/2$.
+		\end{itemize}
+		
+		\item \textbf{Преобразования Фурье вещественных функций одной переменной.}
+		\begin{itemize}
+			\item Свойство: $\bar{Z}(-f) = \bar{Z}^*(f)$.
+			\item Спектр мощности $P(f) = |\bar{Z}(f)|^2$.
+			\item Связь оригиналов и изображений для производных.
+			\item Вычисление Фурье-образов простейших функций: $\delta(t)$, $\theta(t)$, гауссов импульс, прямоугольное окно, элементарный вейвлет (сигнал Габора).
+		\end{itemize}
+		
+		\item \textbf{Многомерные преобразования Фурье.}
+		\begin{itemize}
+			\item Разложение по плоским монохроматическим волнам: $e^{i(\vec{k}\vec{r} - \omega t)}$.
+			\item Таблица соответствия для операторов градиента, дивергенции, ротора, лапласиана.
+			\item Свойства для вещественных полей: $\bar{U}(-\vec{k}, -\omega) = \bar{U}^*(\vec{k}, \omega)$.
+		\end{itemize}
+		
+		\item \textbf{Преобразования Фурье в цилиндрической и сферической системах координат.}
+		\begin{itemize}
+			\item Осесимметричный случай: сведение к преобразованию Ханкеля (Фурье-Бесселя).
+			\item Пример: потенциал $U(\rho) = -Ze^2/\rho$.
+			\item Сферически-симметричный случай: $\bar{U}(k) = \frac{4\pi}{k} \int_0^\infty r U(r) \sin(kr) dr$.
+			\item Примеры: основное состояние атома водорода, потенциал точечного заряда.
+		\end{itemize}
+		
+		\item \textbf{Свертка. Фундаментальные решения дифференциальных уравнений.}
+		\begin{itemize}
+			\item Определение свертки в многомерном пространстве.
+			\item Теорема о свертке: $\widehat{G*F}(\vec{k}) = \bar{G}(\vec{k}) \bar{F}(\vec{k})$.
+			\item Фундаментальное решение уравнения колебаний осциллятора с трением.
+			\item Фундаментальное решение уравнения Гельмгольца (3D): $G(r) = -e^{-q_0 r}/(4\pi r)$.
+			\item Фундаментальное решение волнового уравнения (3D): $G(t,r) = -\frac{c}{4\pi r} \delta(r-ct) \theta(t)$.
+			\item Фундаментальное решение уравнения теплопроводности (3D): $G(t,r) = \frac{\theta(t)}{(4\pi D t)^{3/2}} e^{-r^2/(4Dt)}$.
+		\end{itemize}
+		
+		\item \textbf{Фундаментальное решение уравнения Шредингера для свободной частицы.}
+		\begin{itemize}
+			\item Решение через интеграл Фурье.
+			\item Явный вид: $G(\vec{r}, \vec{r}', t) = \left(\frac{m}{2\pi i \hbar t}\right)^{3/2} \exp\left(\frac{i m |\vec{r} - \vec{r}'|^2}{2\hbar t}\right)$.
+			\item Расплывание одномерного волнового пакета.
+		\end{itemize}
+		
+		\item \textbf{Преобразование Фурье-Бесселя. Применение к задаче электростатики с границей раздела сред.}
+		\begin{itemize}
+			\item Формулы прямого и обратного преобразования.
+			\item Задача: точечный заряд над плоскостью раздела двух диэлектриков ($\varepsilon_1$ и $\varepsilon_2$).
+			\item Использование интеграла $\int_0^\infty e^{-k|z|} J_0(k\rho) dk = 1/\sqrt{\rho^2 + z^2}$.
+		\end{itemize}
+		
+		\item \textbf{Преобразование Лапласа.}
+		\begin{itemize}
+			\item Определение, показатель роста, условия существования.
+			\item Изображения функций $\theta(t)$, $e^{\lambda t}$.
+		\end{itemize}
+		
+		\item \textbf{Основные свойства преобразования Лапласа.}
+		\begin{itemize}
+			\item Линейность.
+			\item Преобразование производных (дифференцирование оригинала).
+			\item Теоремы смещения, запаздывания, подобия.
+			\item Теорема Бореля (о свертке).
+		\end{itemize}
+		
+		\item \textbf{Примеры преобразования Лапласа простейших функций.}
+		\begin{itemize}
+			\item Таблица: $t^n$, $\cos(\omega t)$, $\sin(\omega t)$, $t\cos(\omega t)$, $e^{\lambda t}\sin(\omega t)$ и т.д.
+			\item Задачи на нахождение оригиналов по простым изображениям (например, $1/(p^2(p^2+1))$).
+		\end{itemize}
+		
+		\item \textbf{Формула обращения Римана-Меллина.}
+		\begin{itemize}
+			\item Формулировка теоремы.
+			\item Лемма Жордана.
+			\item Выражение оригинала через сумму вычетов: $f(t) = \sum \text{Res} [\bar{f}(p) e^{pt}]$.
+			\item Пример вычисления интеграла от многозначной функции ($e^{-\alpha\sqrt{p}}/\sqrt{p}$).
+		\end{itemize}
+		
+		\item \textbf{Применение преобразований Лапласа для решения ОДУ и систем ОДУ с постоянными коэффициентами.}
+		\begin{itemize}
+			\item Примеры решения задач Коши (включая систему уравнений).
+		\end{itemize}
+		
+		\item \textbf{Применение преобразований Лапласа для решения ОДУ с переменными коэффициентами.}
+		\begin{itemize}
+			\item Правила соответствия для $ty'(t)$, $ty''(t)$.
+			\item Получение полиномов Лагерра $L_n(t)$.
+			\item Получение интегрального представления для $J_0(t)$.
+		\end{itemize}
+		
+		\item \textbf{Синус и косинус преобразования Фурье. Применение к уравнениям параболического типа в полубесконечном пространстве.}
+		\begin{itemize}
+			\item Задача: $\partial U/\partial t = a^2 \partial^2 U/\partial x^2$, $U(x,0)=0$, $U(0,t)=f(t)$.
+			\item Решение через синус-преобразование Фурье и через преобразование Лапласа.
+			\item Частный случай $U(0,t)=U_0$: $U(x,t) = U_0 \left[1 - \text{erf}\left(\frac{x}{2a\sqrt{t}}\right)\right]$.
+		\end{itemize}
+		
+		\item \textbf{Применение преобразований Лапласа для решения задач математической физики в ограниченной среде.}
+		\begin{itemize}
+			\item Задача о колебаниях закрепленной струны.
+			\item Задача о распространении тепла в ограниченном стержне ($U(0,t)=0$, $U(l,t)=U_0$).
+		\end{itemize}
+	\end{enumerate}
+	
+	\section*{Глава 7. Интегральные уравнения}
+	\begin{enumerate}
+		\setcounter{enumi}{30}
+		\item \textbf{Введение в теорию интегральных уравнений. Классификация. Преобразование дифференциального уравнения в интегральное.}
+		\begin{itemize}
+			\item Уравнения Фредгольма и Вольтерра I и II рода.
+			\item Вывод интегрального уравнения Вольтерра для задачи Коши: $U''+A(x)U'+B(x)U=g(x)$.
+			\item Вывод интегрального уравнения Фредгольма для краевой задачи: $U''+\lambda^2 U=0$, $U(0)=U(1)=0$.
+		\end{itemize}
+		
+		\item \textbf{Интегральные уравнения Вольтерра II рода с разностным ядром.}
+		\begin{itemize}
+			\item Решение с помощью преобразования Лапласа.
+			\item Понятие резольвенты.
+			\item Пример: $U(x) = \int_0^x \sin(x-y)U(y)dy + e^{-x}$.
+		\end{itemize}
+		
+		\item \textbf{Интегральные уравнения Вольтерра I рода. Уравнение Абеля.}
+		\begin{itemize}
+			\item Решение уравнения Абеля: $\int_0^x U(y) (x-y)^{-\alpha} dy = f(x)$, $0<\alpha<1$.
+			\item Формула: $U(x) = \frac{\sin(\pi\alpha)}{\pi} \frac{d}{dx} \int_0^x \frac{f(y)}{(x-y)^{1-\alpha}} dy$.
+		\end{itemize}
+		
+		\item \textbf{Итерационный метод решения уравнений Вольтерра с произвольным непрерывным ядром.}
+		\begin{itemize}
+			\item Построение последовательных приближений.
+			\item Доказательство сходимости и единственности решения.
+		\end{itemize}
+		
+		\item \textbf{Интегральные уравнения Фредгольма II рода. Эрмитовы ядра. Теорема Гильберта-Шмидта.}
+		\begin{itemize}
+			\item Свойства собственных значений и собственных функций.
+			\item Ортогональность собственных функций.
+			\item Разложение ядра по собственным функциям: $K(x,y) = \sum_n \frac{U_n(x) U_n^*(y)}{\lambda_n}$.
+			\item Решение неоднородного уравнения: $U(x) = f(x) + \lambda \sum_n \frac{f_n U_n(x)}{\lambda_n - \lambda}$.
+		\end{itemize}
+		
+		\item \textbf{Уравнения Фредгольма с вырожденным ядром.}
+		\begin{itemize}
+			\item Определение вырожденного ядра: $K(x,y) = \sum_{j=1}^n X_j(x) Y_j(y)$.
+			\item Сведение к системе линейных алгебраических уравнений.
+			\item Нахождение собственных значений и собственных функций.
+			\item Решение неоднородного уравнения.
+		\end{itemize}
+		
+		\item \textbf{Уравнения Фредгольма II рода с ядром $K(x-y)$, зависящим от разности аргументов.}
+		\begin{itemize}
+			\item Решение с помощью преобразования Фурье.
+			\item Резольвента.
+			\item Пример: $U(x) = Ae^{-\beta|x|} + \lambda \int_{-\infty}^{\infty} e^{-\alpha|x-y|}U(y)dy$.
+		\end{itemize}
+		
+		\item \textbf{Решение интегрального уравнения Шредингера для дискретного спектра атома водорода.}
+		\begin{itemize}
+			\item Вывод интегрального уравнения с использованием функции Грина.
+			\item Проверка волновой функции основного состояния $\psi(r) = \frac{1}{\sqrt{\pi a_0^3}} e^{-r/a_0}$.
+			\item Нахождение энергии основного состояния.
+		\end{itemize}
+	\end{enumerate}
+	
+\end{document}
