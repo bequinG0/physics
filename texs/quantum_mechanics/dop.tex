@@ -1,0 +1,239 @@
+% This Source Code Form is subject to the terms of the Mozilla Public
+% License, v. 2.0. If a copy of the MPL was not distributed with this
+% file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage[hyperfootnotes=false]{hyperref}
+\usepackage{geometry}
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{tikz}
+\usepackage{array}
+\geometry{
+	a4paper,
+	top=24mm,
+	bottom=30mm,
+	left=20mm,
+	right=20mm
+}
+
+\newcommand{\blfootnote}[1]{%
+	\begingroup
+	\renewcommand{\thefootnote}{}%
+	\footnote{#1}%
+	\addtocounter{footnote}{-1}%
+	\endgroup
+}
+
+% Отступ первой строки абзаца 1 см
+\setlength{\parindent}{1cm}
+\setlength{\parskip}{0pt}
+\linespread{1}                 % одинарный интервал
+
+% Отключение нумерации страниц
+\pagenumbering{gobble}
+
+% Настройка подписей рисунков и таблиц
+% Используем \caption* для отключения точки, но оставляем обычный \caption
+\usepackage[labelsep=space, justification=centering]{caption}
+\captionsetup[figure]{font=small}   % small = 11pt при 12pt основного шрифта
+\captionsetup[table]{font=small}
+\renewcommand{\figurename}{Рис.}
+\renewcommand{\tablename}{Табл.}
+
+% Убираем точку в конце подписи (переопределяем \caption)
+\usepackage{etoolbox}
+\makeatletter
+\renewcommand{\fnum@figure}{\figurename~\thefigure}
+\renewcommand{\fnum@table}{\tablename~\thetable}
+\apptocmd{\@caption}{\def\@captionheadfont{\normalfont}\def\@captionfont{\normalfont}}{}{}
+\makeatother
+
+% Настройка списка литературы
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}   % нумерация "1.", "2."
+\makeatother
+
+\begin{document}
+	\subsubsection*{Атом водорода}
+	
+	\begin{equation}
+		\dfrac{d^2 u}{dx^2} = - L(r) u(r), \quad L(r) = \dfrac{2m}{\hbar^2} \left[E - V(r)\right] - \dfrac{l(l+1)}{r^2}
+	\end{equation}	
+	
+	\begin{equation}
+		\displaystyle\int\limits_{0}^{\infty} r^s d(u'^2) = - \displaystyle\int\limits_{0}^{\infty} L r^s d(u^2)
+	\end{equation}
+	
+	\begin{equation}
+		-s\displaystyle\int\limits_{0}^{\infty} r^{s-1} \left(\dfrac{du}{dr}\right)^2 dr = s(s-1)\displaystyle\int\limits_{0}^{\infty} r^{s-2} \dfrac{du}{dr} u dr - sr^{s-1} \dfrac{du}{dr} u \bigg|_{0}^{\infty} + \displaystyle\int\limits_{0}^{\infty} s r^{s-1} \dfrac{d^2 u}{dr^2} u dr
+	\end{equation}
+	
+	\begin{equation}
+		-\displaystyle\int\limits_{0}^{\infty} r^{s-1} L u^2 dr = -s\left<r^s L\right>
+	\end{equation}
+	
+	\begin{equation}
+		\left<r^s \right> = \displaystyle\int\limits_{0}^{\infty} r^s u^2 dr = \dfrac{1}{s+1} r^{s+1} u^2 \bigg|_{0}^{\infty} - \dfrac{1}{s+1} \displaystyle\int\limits_{0}^{\infty} 2u \dfrac{du}{dr} r^{s+1} dr
+	\end{equation}
+	
+	\begin{equation}
+		\displaystyle\int\limits_{0}^{\infty} u \dfrac{du}{dr} r^{s+1} dr = \dfrac{1}{2} r^{s+1} u^2 \bigg|_{0}^{\infty} - \dfrac{s+1}{2}\left<r^s\right>
+	\end{equation}
+	
+	\begin{equation}
+		I = \left[r^s \dfrac{du}{dr} - sr^{s-1} \dfrac{du}{dr} + \dfrac{1}{2} s(s-1)r^{s+1} u^2\right]\bigg|_{0}^{\infty} - s\left<r^{s-1} L\right> - \dfrac{1}{2} s(s-1) (s-2) \left<r^{s-3}\right>
+	\end{equation}
+	
+	\begin{equation}
+		u \to_{r \to 0} a_l r^{l+1} \quad \dfrac{du}{dr} \to_{r \to 0} a_l (l+1) r^l \quad \dfrac{d^2 u}{dr^2} = l(l+1) r^{l-1}
+ 	\end{equation}
+ 	
+ 	\quad \textbf{Зам.}
+ 	
+ 	\begin{equation}
+ 		2a_{l}^2 (l+1)^2 \delta_{0, s -2l} = -2s \left<r^{s-1}\right> - \left<r^{s} \dfrac{dL}{dr}\right> - \dfrac{1}{2} s(s-1)(s-2)\left<r^{s-3}\right>
+ 	\end{equation}
+ 	
+ 	$s = l = 0, \quad R(r) = \dfrac{u(r)}{r} \implies $
+ 	
+ 	\begin{equation}
+ 		\implies R(0) = \sqrt{4 \pi} \Psi(0) = a_0 \quad \left|\Psi\right|^2_{r=0} = \dfrac{m}{2\pi\hbar^2} \left< \dfrac{dV}{dr}\right>
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\dfrac{dL}{dr} = - \dfrac{2m}{\hbar^2} \dfrac{dV}{dr} + \dfrac{2l(l+1)}{r^3} = \dfrac{1}{s+2} r^{s+1} u^2 \bigg|_{0}^{\infty} - \dfrac{1}{s+2} \displaystyle\int\limits_{0}^{\infty} 2u \dfrac{du}{dr} r^{s+1} dr
+  	\end{equation}
+ 	
+ 	\subsubsection*{Действие}
+ 	
+ 	\begin{equation}
+ 		S = \displaystyle\int \Psi^{+} (\vec{r}, t) \left(i\hbar \dfrac{\partial}{\partial t} - \hat{H}\right) \Psi(\vec{r}, t) d^3 r dt
+ 	\end{equation}
+ 	
+ 	\quad Пусть гамильтон эрмитов, т.е. $\hat{H}^{+} = \hat{H} $
+ 	
+ 	\begin{equation}
+ 		\begin{cases}
+ 			\dfrac{\delta S}{\delta \Psi^{+}} = 0 \\
+ 			\\
+ 			\dfrac{\delta S}{\delta \Psi} = 0
+ 		\end{cases} \implies 
+ 		\begin{cases}
+ 			i\hbar \dfrac{\partial \Psi}{\partial t} = \hat{H} \Psi \\
+ 			\\
+ 			\dfrac{\delta S}{\delta \Psi} - \dfrac{d}{dt} \dfrac{\delta S}{\delta \dot{\Psi}}
+ 		\end{cases} \implies 
+ 		\begin{cases}
+ 			i\hbar \dfrac{\partial \Psi}{\partial t} = \hat{H} \Psi \\
+ 			\\
+ 			-\Psi^{+} \hat{H} + i\hbar \dfrac{\partial \Psi^+}{\partial t} = 0
+ 		\end{cases}
+ 	\end{equation}
+ 	
+ 	\quad \textbf{Зам.} Необходимо при этом удоблетворять условию:
+ 	
+ 	\begin{equation}
+ 		p = \dfrac{\partial L}{\partial \Psi^{+}} = i\hbar \Psi^{+}
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		S_{stat} = \displaystyle\int \Psi^{+} (E-\hat{H}) \Psi d^3 r
+ 	\end{equation}
+ 	
+ 	\quad В качестве примера рассмотрим осцилятор:
+ 	
+ 	\begin{equation}
+ 		\hat{H}\Psi = -\dfrac{\hbar^2}{2m} \dfrac{d\Psi}{dq^2} + \dfrac{m\omega^2 q^2}{2}\Psi, \quad \Psi \approx e^{-\frac{q^2}{2G^2}}, \quad \dfrac{d^2 \Psi}{dq^2} \approx \dfrac{q^2 - G^2}{G^4} e^{-\frac{q^2}{2G^2}}  
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		S_{stat} = \dfrac{1}{\sqrt{\pi} G} \displaystyle\int\limits_{-\infty}^{\infty} e^{-\frac{q^2}{G^2}} \left(E-\dfrac{\hbar^2}{2mG^2} - \dfrac{q^2}{2} \left[m\omega^2 - \dfrac{\hbar^2}{mG^4}\right]\right)dq
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\dfrac{1}{\sqrt{\pi} G} \displaystyle\int\limits_{-\infty}^{\infty} e^{-\frac{q^2}{G^2}} \left(E-\dfrac{\hbar^2}{2mG^2} - \dfrac{q^2}{2} \left[m\omega^2 - \dfrac{\hbar^2}{mG^4}\right]\right)dq = E - \dfrac{\hbar^2}{2mG^2} - \dfrac{G^2}{4} \left(m\omega^2 - \dfrac{\hbar^2}{mG^4}\right)
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\dfrac{dS}{d(G^2)} (G^2) = \dfrac{\hbar^2}{2 m G^4} - \dfrac{m\omega^2}{4} = 0, \quad G_0^2 = \dfrac{\hbar}{m\omega}
+ 	\end{equation}
+ 	
+ 	
+ 	\subsubsection*{Трансляции}
+ 	
+ 	\quad Оператор трансляции: $e^{-a \frac{d}{dx}} \Psi(x) = \Psi(x-a) \implies \vec{r} \to^{T_a} \vec{r} - \vec{a}$
+ 	
+ 	\begin{equation}
+ 		\hat{T_a} \left| \vec{r} \right> = \left| \vec{r} - \vec{a} \right> \quad \left< \vec{r} \left| \hat{T_a} \right| \Psi \right> = \Psi(\vec{r} + \vec{a})
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\hat{T_1} \left| \Psi_a \right> = \left| \Psi_a \right>  \quad \left< \vec{r} \left| \hat{T_a}^{+} \hat{T_a} \right| \Psi \right> = \left< \vec{r_a} | \Psi_a \right> = \left< \vec{r} | \Psi \right>
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\left< \vec{r'} \left| \hat{F} \right| \vec{r} \right> = F(\vec{r'}, \vec{r}) = F_{a} (\vec{r'}_a, \vec{r_a}) = \left< \vec{r_a '} \left| \hat{F_a} \right| \vec{r_a} \right> 
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\implies \left< \vec{r'} \left| \hat{T_a}^+ \hat{F_a} \hat{T_a} \right| \vec{r} \right> = \left< \vec{r'} \left| \hat{F} \right| \vec{r} \right> \Leftrightarrow \hat{F_a} = \hat{T_a} \hat{F} \hat{T_a}^{+}, \quad \hat{F_a} = T_a^{-1} (\hat{F})
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\hat{F} \left| F_n \right> = F_n \left| F_n \right>, \quad f(\hat{F}) \left| F_n \right> = f (F_n) \left| F_n\right> 
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		f^{-1} (\hat{F}) \left| f(F_n) \right> = f^{-1} (f(F_n)) \left| f(F_n) \right> = F_n \left| f(F_n) \right> 
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\implies \hat{F_a} = \hat{T_a} \hat{F} \hat{T_a}^\dagger = T_a^{-1} (\hat{F})
+ 	\end{equation}
+ 	
+ 	\quad Если в величины под действием преобразований умеют обращаться, то 
+ 	
+ 	\begin{equation}
+ 		f_\sigma = \sigma(f) \quad \hat{F_\sigma} = \hat\sigma \hat{F} \hat\sigma^{\dagger} = \sigma^{-1} (\hat{F})
+ 	\end{equation}
+ 	
+ 	\subsubsection*{Инфинитозимальные преобразования}
+ 	
+ 	\begin{equation}
+ 		\lim_{a \to 0} \hat{T_a} = 1 + \dfrac{i}{\hbar} (\vec{\hat{p}}, \vec{a}) \equiv 1 + i (\vec{\Gamma}, \vec{a}), \quad \Gamma_i = \dfrac{\hat{p_i}}{\hbar} 
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\hat{T_a} \circ \hat{T_b} = \hat{T_c} \circ (\hat{T_b } \circ \hat{T_a}) \quad \Gamma_a = \Gamma_i a_i
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\left[ \Gamma_a, \Gamma_b \right] = i\Gamma_c \quad \hat{T_a} = 1+i\Gamma_a
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\left(1 + i\Gamma_a\right) \circ \left(1 + i \Gamma_b\right) = \left(1 + i\Gamma_c\right) \circ \left(\left(1 + \Gamma_b\right) \circ \left(1 + i\Gamma_a\right)\right)
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\hat{T_a} r_a \hat{T_a}^\dagger = \left(1 + i\Gamma_i a_i \right) r_j \left(1 + i\Gamma_k a_k\right)^\dagger = -ir_j \Gamma_k a_k + i \Gamma_i a_i r_j = a_j
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		i\left[\Gamma_i a_i, r_j\right] = a_j \Leftrightarrow i\left[\Gamma_i, r_j\right] a_i = a_i \delta_{ij} 
+ 	\end{equation}
+ 	
+ 	\begin{equation}
+ 		\dfrac{i}{\hbar} \left[p_i, r_j\right] = \delta_{ij}
+ 	\end{equation}
+ 	
+ 	\subsubsection*{Анонсы:}
+ 	
+\end{document}
